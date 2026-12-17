@@ -41,7 +41,7 @@ Hinmühler Weg 33
 ## Kontakt
 
 **Christian Schmitt**  
-Bennigsenstraße 3  
+Bennigsenstraße 3
 81929 München
 
 - E-Mail: [c-schmitt@live.de](mailto:c-schmitt@live.de)
