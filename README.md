@@ -44,5 +44,4 @@ Hinmühler Weg 33
 Bennigsenstraße 3  
 81929 München
 
-- Telefon: [01515 354 4619](tel:+4915153544619)
 - E-Mail: [c-schmitt@live.de](mailto:c-schmitt@live.de)
